@@ -2,8 +2,14 @@
 
 ###################################################################################################
 # script to create 100m raster cells of Zensus 2022 data (Bevoelkerungszahl im 100 Meter-Gitter)
+#
+# SPDX-FileCopyrightText: (c) 2019-2026 by Hannes Blitza and Markus Neteler
+# SPDX-License-Identifier: Apache-2.0
+#
 # required: GRASS GIS 8.5+ (uses the default SQLite database backend, no PostgreSQL needed)
+#
 # original Zensus 2011 version: Hannes Blitza, blitza@terrestris.de
+#
 # updated for Zensus 2022: the PostgreSQL/PostGIS join with the BKG geogitter polygons is no
 # longer needed, since the Zensus 2022 CSV already contains the grid cell center coordinates
 # (x_mp_100m, y_mp_100m in EPSG:3035); the CSV is imported as points and rasterized directly
