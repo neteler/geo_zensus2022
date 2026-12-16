@@ -64,8 +64,8 @@ Schritte nicht-interaktiv aus (`grass --exec`).
 
 ## Geschichte
 
-Das Skript basiert auf dem ursprünglichen Zensus-2011-Skript von Hannes Blitza
-(blitza@terrestris.de) und wurde für Zensus 2022 angepasst:
+Das Skript basiert auf dem ursprünglichen [Zensus-2011-Skript](https://github.com/hblitza/geo_zensus11)
+von Hannes Blitza (blitza@terrestris.de) und wurde für Zensus 2022 angepasst:
 - Wegfall von PostgreSQL/PostGIS und `shp2pgsql`
 - Wegfall des BKG-Geogitter-Joins (~1,1 GB, ~40 Mio. Polygone)
 - Direkter CSV-zu-Punkte-zu-Raster-Workflow in GRASS GIS mit SQLite-Backend
