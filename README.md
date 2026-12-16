@@ -5,7 +5,7 @@ Erstellung des Zensus-2022-Bevölkerungsrasters im 100-Meter-Gitter mit GRASS GI
 ## Zweck
 
 Dieses Repository enthält ein Bash-Skript (`get_zensus2022.sh`), das die
-[Zensus-2022-Bevölkerungszahl im 100 Meter-Gitter](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus/_zensus-gitterdaten.html)
+[Zensus-2022-Bevölkerungszahl im 100 Meter-Gitter](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html)
 des Statistischen Bundesamtes (Destatis) als 100-m-Raster in GRASS GIS 8.5 aufbereitet.
 
 Im Gegensatz zum alten Zensus-2011-Workflow wird hier **keine PostgreSQL/PostGIS-Datenbank**
@@ -72,4 +72,4 @@ Das Skript basiert auf dem ursprünglichen Zensus-2011-Skript von Hannes Blitza
 
 ## Lizenz
 
-Siehe LICENSE-Datei (falls vorhanden).
+Apache-2.0, siehe `LICENSES/Apache-2.0.txt`
